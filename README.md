@@ -214,25 +214,9 @@ File: [`Phone_Pe_Dashboard.pbix`](Phone_Pe_Dashboard.pbix)
 
 ---
 
-## ▶️ How to Run
-
-1. Clone the repository
-   ```bash
-   git clone https://github.com/<your-username>/<repo-name>.git
-   ```
-2. Install dependencies
-   ```bash
-   pip install pandas numpy matplotlib seaborn sqlalchemy pymysql
-   ```
-3. Open `PhonePe_Analysis.ipynb` and update the CSV path.
-4. *(Optional)* Create a MySQL database named `Phone_pe`, set your own credentials in the notebook, and run the loading cells; then run `Phonepe_sql.sql`.
-5. Open `Phone_Pe_Dashboard.pbix` in Power BI Desktop.
-
----
-
 ## 👤 Author
 
 **Shubham**
-🔗 LinkedIn: <add-your-link> · 💻 GitHub: <add-your-link>
+🔗 LinkedIn: <linkedin.com/in/shubham-pardeshi-8730b1349> · 💻 GitHub: <https://github.com/Shubham957945>
 
 ⭐ If you found this project useful, please star the repository!
